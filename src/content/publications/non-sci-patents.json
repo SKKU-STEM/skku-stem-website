@@ -7,7 +7,7 @@
       "kind": "non-sci",
       "title": "4DZip: a verifiable lossless compression tool for 4D-STEM data from counting and integrating detectors",
       "titleEn": "",
-      "link": "10.1186/s42649-026-00150-w",
+      "link": "https://doi.org/10.1186/s42649-026-00150-w",
       "region": "",
       "inventors": "",
       "patentNo": "",
@@ -18,7 +18,7 @@
       "status": "",
       "authors": "Hang Sik Kim, Hyun-woong Park, Young-Min Kim*",
       "journal": "Applied Microscopy",
-      "volumePages": "accepted",
+      "volumePages": "56(1), 30",
       "publisher": "",
       "isbn": "",
       "publicationDate": ""
